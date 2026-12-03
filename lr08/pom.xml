@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>ua.duikt.kpz</groupId>
+    <artifactId>lr08</artifactId>
+    <version>1.0</version>
+    <name>LR08 - acceptance tests for vendor OverduePolicy</name>
+
+    <properties>
+        <maven.compiler.release>21</maven.compiler.release>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <junit.version>5.11.4</junit.version>
+        <!-- додаткові параметри JVM тестів, напр. -DextraArgLine=-Duser.timezone=Pacific/Auckland -->
+        <extraArgLine></extraArgLine>
+    </properties>
+
+    <dependencies>
+        <!-- Модуль підрядника: встановлюється в локальне сховище з vendor/v2-vendor.jar (див. README) -->
+        <dependency>
+            <groupId>ua.vendor</groupId>
+            <artifactId>vendor</artifactId>
+            <version>1.0</version>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <version>${junit.version}</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.5.2</version>
+                <configuration>
+                    <!-- номер збірки: mvn test -Dbuild=N (Maven передає -D у тести як системну властивість; без параметра — збірка 1) -->
+                    <argLine>-Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 ${extraArgLine}</argLine>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>
