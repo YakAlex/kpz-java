@@ -1,0 +1,23 @@
+# Maven / build
+target/
+*.class
+dependency-reduced-pom.xml
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.DotSettings.user
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Word lock files
+~$*.docx
+
+# H2 / runtime data
+/data/
+*.log
+
+.run/

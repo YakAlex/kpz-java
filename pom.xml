@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- Агрегатор: відкриває всі роботи в IntelliJ IDEA одним проєктом і збирає їх командою mvn package -->
+    <groupId>ua.duikt.kpz</groupId>
+    <artifactId>kpz-java</artifactId>
+    <version>1.0</version>
+    <packaging>pom</packaging>
+    <name>KPZ Java - practical and lab works</name>
+
+    <modules>
+        <module>pr01</module>
+        <module>lr01</module>
+        <module>pr02</module>
+        <module>lr02</module>
+        <module>pr03</module>
+        <module>lr03</module>
+        <module>pr04</module>
+        <module>lr04</module>
+        <module>pr05</module>
+        <module>lr05</module>
+        <module>pr06</module>
+        <module>lr06</module>
+        <module>pr07</module>
+        <module>lr07</module>
+        <module>pr08</module>
+        <module>lr08</module>
+        <module>pr09</module>
+        <module>sr01</module>
+        <module>sr02</module>
+    </modules>
+</project>
